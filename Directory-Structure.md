@@ -13,14 +13,10 @@
 │   │   │   ├── positive.hpp
 │   │   │   ├── rest.hpp
 │   │   │   └── sleep.hpp
-│   │   ├── docs # documentation
-│   │   │   ├── CHANGELOG.md
-│   │   │   ├── LICENSE
-│   │   │   ├── README.md
-│   │   │   └── dependeces.svg
-│   │   └── workflows
-│   │       ├── push.yml
-│   │       └── release.yml
+│   │   └── docs # documentation
+│   │       ├── CHANGELOG.md
+│   │       ├── LICENSE
+│   │       └── README.md
 │   ├── local-libreries
 │   │   ├── help.hpp
 │   │   ├── login.hpp
@@ -46,5 +42,5 @@
 ├── manager.1
 └── requirements.in
 
-9 directories, 34 files
+8 directories, 31 files
 ```
