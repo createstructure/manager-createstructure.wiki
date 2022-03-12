@@ -16,9 +16,7 @@
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
 │   │       ├── LICENSE
-│   │       ├── README.md
-│   │       ├── libraries-createstructure-Class-UML.svg
-│   │       └── libraries-createstructure.drawio
+│   │       └── README.md
 │   ├── local-libreries
 │   │   ├── help.hpp
 │   │   ├── login.hpp
@@ -40,7 +38,9 @@
 │       └── format
 ├── docs # documentation
 │   ├── LICENSE
-│   └── README.md
+│   ├── README.md
+│   ├── manager-createstructure-Class-UML.svg
+│   └── manager-createstructure.drawio
 ├── manager.1
 └── requirements.in
 
