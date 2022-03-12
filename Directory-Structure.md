@@ -38,9 +38,10 @@
 │       └── format
 ├── docs # documentation
 │   ├── LICENSE
-│   └── README.md
+│   ├── README.md
+│   └── manager-createstructure.drawio
 ├── manager.1
 └── requirements.in
 
-8 directories, 31 files
+8 directories, 32 files
 ```
