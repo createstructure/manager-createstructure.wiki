@@ -16,7 +16,9 @@
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
 │   │       ├── LICENSE
-│   │       └── README.md
+│   │       ├── README.md
+│   │       ├── libraries-createstructure-Class-UML.svg
+│   │       └── libraries-createstructure.drawio
 │   ├── local-libreries
 │   │   ├── help.hpp
 │   │   ├── login.hpp
@@ -44,5 +46,5 @@
 ├── manager.1
 └── requirements.in
 
-8 directories, 33 files
+8 directories, 35 files
 ```
