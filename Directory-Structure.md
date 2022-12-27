@@ -41,11 +41,10 @@
 ├── docs # documentation
 │   ├── LICENSE
 │   ├── README.md
-│   ├── docs # documentation
-│   │   └── manager-createstructure-Class-UML.svg
+│   ├── manager-createstructure-Class-UML.svg
 │   └── manager-createstructure.drawio
 ├── manager.1
 └── requirements.in
 
-9 directories, 35 files
+8 directories, 35 files
 ```
