@@ -6,12 +6,18 @@
 ├── bin # source code
 │   ├── global-libraries
 │   │   ├── bin # source code
+│   │   │   ├── cryptation.cpp
 │   │   │   ├── cryptation.hpp
+│   │   │   ├── emoji.cpp
 │   │   │   ├── emoji.hpp
+│   │   │   ├── inputs.cpp
 │   │   │   ├── inputs.hpp
 │   │   │   ├── json.hpp
+│   │   │   ├── positive.cpp
 │   │   │   ├── positive.hpp
+│   │   │   ├── rest.cpp
 │   │   │   ├── rest.hpp
+│   │   │   ├── sleep.cpp
 │   │   │   └── sleep.hpp
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
@@ -20,9 +26,13 @@
 │   │       ├── libraries-createstructure-Class-UML.svg
 │   │       └── libraries-createstructure.drawio
 │   ├── local-libreries
+│   │   ├── help.cpp
 │   │   ├── help.hpp
+│   │   ├── login.cpp
 │   │   ├── login.hpp
+│   │   ├── memory.cpp
 │   │   ├── memory.hpp
+│   │   ├── version.cpp
 │   │   └── version.hpp
 │   ├── manager.cpp
 │   └── manager.yml
@@ -46,5 +56,5 @@
 ├── manager.1
 └── requirements.in
 
-8 directories, 35 files
+8 directories, 45 files
 ```
