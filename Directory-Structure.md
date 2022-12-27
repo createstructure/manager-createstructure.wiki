@@ -25,7 +25,7 @@
 │   │       ├── README.md
 │   │       ├── libraries-createstructure-Class-UML.svg
 │   │       └── libraries-createstructure.drawio
-│   ├── local-libreries
+│   ├── local-libraries
 │   │   ├── help.cpp
 │   │   ├── help.hpp
 │   │   ├── login.cpp
