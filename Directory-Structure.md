@@ -2,6 +2,7 @@
 
 ```
 ../repo
+├── Class-UML.md
 ├── Makefile
 ├── bin # source code
 │   ├── global-libraries
@@ -56,5 +57,5 @@
 ├── manager.1
 └── requirements.in
 
-8 directories, 45 files
+8 directories, 46 files
 ```
