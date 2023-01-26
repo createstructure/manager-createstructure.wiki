@@ -6,6 +6,7 @@
 ├── Makefile
 ├── bin # source code
 │   ├── global-libraries
+│   │   ├── Makefile
 │   │   ├── bin # source code
 │   │   │   ├── cryptation.cpp
 │   │   │   ├── cryptation.hpp
@@ -57,5 +58,5 @@
 ├── manager.1
 └── requirements.in
 
-8 directories, 46 files
+8 directories, 47 files
 ```
